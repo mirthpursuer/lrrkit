@@ -1,0 +1,28 @@
+# Build and packaging
+build/
+dist/
+*.egg-info/
+src/*.egg-info/
+
+# Environments
+.venv/
+venv/
+
+# Tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editors and system
+.vscode/
+.idea/
+.DS_Store
+
+# Internal notes about the unpublished research project; never publish
+docs/development/source_audit.md
+docs/development/oss_application.md

@@ -1,0 +1,96 @@
+{
+  "environment": {
+    "cpu": "Intel(R) Xeon(R) Silver 4316 CPU @ 2.30GHz",
+    "platform": "Linux x86_64",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "blas_threads": "8"
+  },
+  "configuration": {
+    "sizes": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "m": 40,
+    "k": 10,
+    "repeat": 3
+  },
+  "solver": [
+    {
+      "grid": 20,
+      "n": 400,
+      "m": 40,
+      "k": 10,
+      "dense": 0.005150452256202698,
+      "sparse": 0.0030425600707530975,
+      "callable": 0.0023898021318018436,
+      "max_relative_eigenvalue_error": 61.31761810439111,
+      "reference_eigensolver": 0.012186589185148478
+    },
+    {
+      "grid": 40,
+      "n": 1600,
+      "m": 40,
+      "k": 10,
+      "dense": 0.04188848007470369,
+      "sparse": 0.0038633509539067745,
+      "callable": 0.0032310960814356804,
+      "max_relative_eigenvalue_error": 288.20444210512187,
+      "reference_eigensolver": 0.024954610038548708
+    },
+    {
+      "grid": 60,
+      "n": 3600,
+      "m": 40,
+      "k": 10,
+      "dense": 0.33795195911079645,
+      "sparse": 0.00775859085842967,
+      "callable": 0.007583457976579666,
+      "max_relative_eigenvalue_error": 674.3980110802052,
+      "reference_eigensolver": 0.068008191883564
+    },
+    {
+      "grid": 80,
+      "n": 6400,
+      "m": 40,
+      "k": 10,
+      "dense": 0.9717261982150376,
+      "sparse": 0.009586270898580551,
+      "callable": 0.008634749799966812,
+      "max_relative_eigenvalue_error": 1225.7574087198634,
+      "reference_eigensolver": 0.0851448979228735
+    }
+  ],
+  "diagnostics": [
+    {
+      "grid": 40,
+      "m": 20,
+      "orthonormalize": 0.0009837951511144638,
+      "ritz_pairs": 0.002568719908595085,
+      "principal_angles": 0.0014845458790659904
+    },
+    {
+      "grid": 40,
+      "m": 80,
+      "orthonormalize": 0.005162463989108801,
+      "ritz_pairs": 0.007893513888120651,
+      "principal_angles": 0.0015101609751582146
+    },
+    {
+      "grid": 60,
+      "m": 20,
+      "orthonormalize": 0.00216924911364913,
+      "ritz_pairs": 0.004825242795050144,
+      "principal_angles": 0.0025433218106627464
+    },
+    {
+      "grid": 60,
+      "m": 80,
+      "orthonormalize": 0.009367628954350948,
+      "ritz_pairs": 0.014095910359174013,
+      "principal_angles": 0.002631348092108965
+    }
+  ]
+}

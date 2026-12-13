@@ -1,0 +1,273 @@
+{
+  "example": "03_ill_conditioned_basis",
+  "config": {
+    "nx": 24,
+    "ny": 24,
+    "seed": 3,
+    "k": 6,
+    "deltas": [
+      0.1,
+      0.001,
+      1e-05,
+      1e-07,
+      1e-09,
+      1e-11,
+      1e-13
+    ],
+    "forced_rank_rtol": 1e-28
+  },
+  "results": {
+    "runs": {
+      "eigenvector": [
+        {
+          "delta": 0.1,
+          "reported_rank": 6,
+          "rank_deficient": false,
+          "default": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 3.0749373658299687e-14,
+            "condition_number": 401.99751242242706
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 3.0749373658299687e-14,
+            "condition_number": 401.99751242242706
+          }
+        },
+        {
+          "delta": 0.001,
+          "reported_rank": 6,
+          "rank_deficient": false,
+          "default": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 2.8929884092719825e-14,
+            "condition_number": 4000002.0007367968
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 2.8929884092719825e-14,
+            "condition_number": 4000002.0007367968
+          }
+        },
+        {
+          "delta": 1e-05,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 3.4430993889066655e-13,
+            "condition_number": 39999663625.30648
+          }
+        },
+        {
+          "delta": 1e-07,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 2.6649873823806095e-12,
+            "condition_number": 430515871772533.5
+          }
+        },
+        {
+          "delta": 1e-09,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          }
+        },
+        {
+          "delta": 1e-11,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          }
+        },
+        {
+          "delta": 1e-13,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          }
+        }
+      ],
+      "random": [
+        {
+          "delta": 0.1,
+          "reported_rank": 6,
+          "rank_deficient": false,
+          "default": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.450207133473928,
+            "condition_number": 403.7914835528137
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.450207133473928,
+            "condition_number": 403.7914835528137
+          }
+        },
+        {
+          "delta": 0.001,
+          "reported_rank": 6,
+          "rank_deficient": false,
+          "default": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.450207133473707,
+            "condition_number": 4017941.600141285
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.450207133473707,
+            "condition_number": 4017941.600141285
+          }
+        },
+        {
+          "delta": 1e-05,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.450207133455415,
+            "condition_number": 40179546304.68341
+          }
+        },
+        {
+          "delta": 1e-07,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.45020713351336,
+            "condition_number": 431806122838268.75
+          }
+        },
+        {
+          "delta": 1e-09,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          }
+        },
+        {
+          "delta": 1e-11,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          }
+        },
+        {
+          "delta": 1e-13,
+          "reported_rank": 5,
+          "rank_deficient": true,
+          "default": {
+            "outcome": "InsufficientTrialSpaceError",
+            "rank": 5,
+            "error": null,
+            "condition_number": null
+          },
+          "forced": {
+            "outcome": "solved",
+            "rank": 6,
+            "error": 25.45030880914777,
+            "condition_number": 1.213601583796681e+17
+          }
+        }
+      ]
+    },
+    "reference_eigenvalues": [
+      19.52588102734333,
+      46.710563675317694,
+      52.38282581506427,
+      76.9702589208195,
+      96.73210455574923,
+      99.88171855157879
+    ]
+  }
+}

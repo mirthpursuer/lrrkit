@@ -1,0 +1,8 @@
+include README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md
+include PROVENANCE.md RELEASE_CHECKLIST.md CITATION.cff
+include LICENSE*
+include docs/api.md docs/diagnostics.md
+recursive-include tests *.py
+recursive-include examples *.py
+recursive-include benchmarks *.py *.md
+prune docs/development

@@ -1,0 +1,24 @@
+# PLACEHOLDER. This file is not valid citation metadata until the project
+# owner has replaced every value marked TO BE SET. See RELEASE_CHECKLIST.md.
+cff-version: 1.2.0
+message: >-
+  lrrkit has not been released. This record is a placeholder and must be
+  completed by the project owner before publication.
+title: "lrrkit: a toolkit for Rayleigh-Ritz approximation and reliability diagnostics"
+type: software
+authors:
+  - name: "TO BE SET BY THE PROJECT OWNER"
+    affiliation: "TO BE SET BY THE PROJECT OWNER"
+version: "0.1.0"
+date-released: "TO BE SET BY THE PROJECT OWNER"
+repository-code: "TO BE SET BY THE PROJECT OWNER"
+abstract: >-
+  lrrkit computes approximate eigenpairs of Hermitian eigenvalue problems
+  from a trial basis and reports how far the result can be trusted.
+keywords:
+  - "eigenvalue"
+  - "Rayleigh-Ritz"
+  - "generalized eigenproblem"
+  - "subspace"
+  - "numerical stability"
+license: "MIT"

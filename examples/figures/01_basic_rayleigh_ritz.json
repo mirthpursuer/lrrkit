@@ -1,0 +1,92 @@
+{
+  "example": "01_basic_rayleigh_ritz",
+  "config": {
+    "nx": 40,
+    "ny": 40,
+    "seed": 1,
+    "k": 6,
+    "sizes": [
+      6,
+      12,
+      20,
+      30,
+      42
+    ]
+  },
+  "results": {
+    "convergence": {
+      "sine": [
+        {
+          "size": 6,
+          "max_eigenvalue_error": 0.05244725919286925,
+          "max_relative_residual": 0.11375545474779958,
+          "condition_number": 1.3918973143228786
+        },
+        {
+          "size": 12,
+          "max_eigenvalue_error": 0.0131651419898365,
+          "max_relative_residual": 0.08374397440242945,
+          "condition_number": 1.6430541040140085
+        },
+        {
+          "size": 20,
+          "max_eigenvalue_error": 0.004072425316213923,
+          "max_relative_residual": 0.06371837257954867,
+          "condition_number": 1.8617990110787421
+        },
+        {
+          "size": 30,
+          "max_eigenvalue_error": 0.00187251196202408,
+          "max_relative_residual": 0.04419248111751199,
+          "condition_number": 1.9707693061950595
+        },
+        {
+          "size": 42,
+          "max_eigenvalue_error": 0.000259564685736825,
+          "max_relative_residual": 0.01924676391879068,
+          "condition_number": 2.1564591445166434
+        }
+      ],
+      "random": [
+        {
+          "size": 6,
+          "max_eigenvalue_error": 330.4350025401809,
+          "max_relative_residual": 0.26426772838268475,
+          "condition_number": 1.1381186260417504
+        },
+        {
+          "size": 12,
+          "max_eigenvalue_error": 318.8244295639537,
+          "max_relative_residual": 0.2759050837253586,
+          "condition_number": 1.3209752337421916
+        },
+        {
+          "size": 20,
+          "max_eigenvalue_error": 308.096185836319,
+          "max_relative_residual": 0.27864907478981965,
+          "condition_number": 1.5026414458134765
+        },
+        {
+          "size": 30,
+          "max_eigenvalue_error": 301.1277303874574,
+          "max_relative_residual": 0.2789804749937894,
+          "condition_number": 1.6364357587543785
+        },
+        {
+          "size": 42,
+          "max_eigenvalue_error": 294.14484748711874,
+          "max_relative_residual": 0.28147207711871075,
+          "condition_number": 1.8271927725064647
+        }
+      ]
+    },
+    "reference_eigenvalues": [
+      19.13491656208607,
+      46.54805052706884,
+      48.93349566938641,
+      76.64839043336006,
+      92.45652534605057,
+      100.45099543418648
+    ]
+  }
+}
