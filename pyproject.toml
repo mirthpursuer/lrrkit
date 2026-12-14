@@ -8,6 +8,10 @@ version = "0.1.0"
 description = "Rayleigh-Ritz approximation, generalized eigenproblems, subspace analysis, and numerical reliability diagnostics"
 readme = "README.md"
 license = {text = "MIT"}
+[project.urls]
+Homepage = "https://github.com/mirthpursuer/lrrkit"
+Issues = "https://github.com/mirthpursuer/lrrkit/issues"
+Changelog = "https://github.com/mirthpursuer/lrrkit/blob/main/CHANGELOG.md"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.23",
