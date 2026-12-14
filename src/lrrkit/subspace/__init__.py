@@ -318,7 +318,7 @@ def b_norm(basis: Any, B: OperatorLike | None = None) -> NDArray[np.float64]:
     V = V0.astype(work, copy=False)
     Bop = as_operator(B, V.shape[0], "B", None).cast(work)
     BV = np.asarray(Bop.apply(V), dtype=work)
-    squared = np.einsum("ij,ij->j", np.asarray(V, dtype=work).conj(), BV).real
+    squared = (np.asarray(V, dtype=work).conj() * BV).sum(axis=0).real
     return np.sqrt(np.where(squared >= 0, squared, np.nan))
 
 

@@ -236,6 +236,10 @@ def scalar_elliptic_2d(
     def harmonic(u: NDArray, v: NDArray) -> NDArray[np.float64]:
         return 2.0 * u * v / (u + v)
 
+    axp: NDArray[np.float64]
+    axm: NDArray[np.float64]
+    ayp: NDArray[np.float64]
+    aym: NDArray[np.float64]
     if diffusion is None:
         axp = axm = ayp = aym = np.ones((nx, ny), dtype=np.float64)
     else:

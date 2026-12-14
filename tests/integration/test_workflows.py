@@ -9,6 +9,7 @@ from lrrkit import (
     IllConditionedError,
     InsufficientTrialSpaceError,
     NotHermitianError,
+    NumericalError,
     analyze_conditioning,
     analyze_representation,
     analyze_ritz_pairs,
@@ -144,7 +145,9 @@ def test_errors_never_degenerate_into_silent_results():
             np.eye(6)[:, [0]] - 1e-12 * np.eye(6)[:, [1]],
         ]
     )
-    with pytest.raises(IllConditionedError):
+    # At a condition number near 1e16 the roundoff decides which of the two
+    # explicit errors is raised; it never returns a result.
+    with pytest.raises((IllConditionedError, NumericalError)):
         rayleigh_ritz(np.eye(6), None, nearly_dependent, 1, rank_rtol=1e-28)
     with pytest.raises(NotHermitianError):
         rayleigh_ritz(np.array([[0.0, 1.0], [0.0, 0.0]]), None, np.eye(2), 1)
