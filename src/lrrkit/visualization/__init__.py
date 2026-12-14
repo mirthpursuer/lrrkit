@@ -140,7 +140,7 @@ def plot_condition_numbers(
     labels = list(condition_numbers)
     values = np.array([condition_numbers[name] for name in labels], dtype=np.float64)
     finite = values[np.isfinite(values) & (values > 0)]
-    top = float(finite.max() * 10.0) if finite.size else 1.0  # type: ignore[call-overload]
+    top = float(np.max(finite) * 10.0) if finite.size else 1.0
     drawn = np.where(np.isfinite(values) & (values > 0), values, top)
     bars = ax.bar(labels, drawn)
     for bar, value in zip(bars, values, strict=True):

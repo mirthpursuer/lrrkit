@@ -233,11 +233,11 @@ def scalar_elliptic_2d(
     hx, hy = length_x / (nx + 1), length_y / (ny + 1)
     n = nx * ny
 
-    def harmonic(u: NDArray, v: NDArray) -> NDArray:
+    def harmonic(u: NDArray, v: NDArray) -> NDArray[np.float64]:
         return 2.0 * u * v / (u + v)
 
     if diffusion is None:
-        axp = axm = ayp = aym = np.ones((nx, ny))
+        axp = axm = ayp = aym = np.ones((nx, ny), dtype=np.float64)
     else:
         if diffusion.shape != (nx + 2, ny + 2) or np.any(diffusion <= 0):
             raise ValueError("diffusion must be a positive array of shape (nx + 2, ny + 2)")

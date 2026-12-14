@@ -317,8 +317,8 @@ def b_norm(basis: Any, B: OperatorLike | None = None) -> NDArray[np.float64]:
     work = np.dtype(np.complex128 if complex_input else np.float64)
     V = V0.astype(work, copy=False)
     Bop = as_operator(B, V.shape[0], "B", None).cast(work)
-    BV = Bop.apply(V)
-    squared = np.real(np.einsum("ij,ij->j", V.conj(), BV))
+    BV = np.asarray(Bop.apply(V), dtype=work)
+    squared = np.einsum("ij,ij->j", np.asarray(V, dtype=work).conj(), BV).real
     return np.sqrt(np.where(squared >= 0, squared, np.nan))
 
 
@@ -459,7 +459,7 @@ def effective_rank(
     s = np.linalg.svd(M, compute_uv=False)
     if rtol is None:
         rtol = max(M.shape) * (
-            np.finfo(np.dtype(float)).eps if M.dtype.kind != "f" else np.finfo(M.dtype).eps
+            np.finfo(float).eps if M.dtype.kind != "f" else np.finfo(M.dtype.type).eps
         )
     elif not 0.0 < rtol < 1.0:
         raise InvalidInputError(f"rtol must lie in (0, 1), got {rtol}")
